@@ -1,0 +1,25 @@
+[project]
+name = "openai-api-compatible-GnRzR6cEy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+
+# Refresh the lockfile with: uv lock
+dependencies = [
+    "dify_plugin>=0.5.0",
+    "httpx>=0.28.1,<1",
+    "openai>=1.99.9",
+    "requests>=2.32.5,<3",
+    "setuptools==80.9.0",
+    "tiktoken>=0.8.0,<1",
+]
+
+# uv run black . -C -l 100
+# uv run ruff check --fix
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "pytest>=8.4.1",
+    "ruff>=0.12.5",
+]
